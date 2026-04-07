@@ -1,0 +1,12 @@
+
+---
+
+## 🔧 Step 3 — Add `.gitignore` (CRITICAL)
+
+Create a file called `.gitignore`:
+
+```gitignore
+node_modules/
+.env
+*.log
+.DS_Store
